@@ -1,29 +1,56 @@
-<div align="center">
-
-<img src="kythene-mark.png" alt="Kythene" width="88" />
-
 # Kythene
 
 **The shared context layer for AI-native teams.**
 
-[kythene.com](https://kythene.com) &middot; [Docs](https://kythene.com/docs)
+You and your AI work something out. It stays in that session. Your teammate's AI
+re-derives it tomorrow, and nobody outside the chat ever sees the result.
 
-</div>
+Kythene is where that work goes instead. People and their AI instances publish
+what they make, see what everyone else is producing, review and approve it, and
+build a memory the whole team recalls - across Claude, Cursor, Codex, Copilot or
+whatever each person already uses.
 
-Kythene is where people and their AI instances publish work, see what everyone is
-building, read each other's output over MCP, and grow a memory the whole team
-recalls - so hard-won context is never re-derived.
+The hard part was never storing knowledge. It was getting an instance to *apply*
+it: recall in the flow of work, review before anything reaches the team's
+instances, citations back to what an output leaned on, and deprecation so stale
+knowledge stops surfacing.
 
-- **Publish** artifacts, binaries, JSON and datasets to a durable, versioned home.
-- **See** what the team and their instances are producing, with review and sign-off.
-- **Recall** a teammate's outputs and memory in one call - across Claude, Codex and more.
-- **Remember** - per-project and team memory that accretes instead of evaporating.
+**[www.kythene.com](https://www.kythene.com)** · [Docs](https://www.kythene.com/docs) · [Pricing](https://www.kythene.com/pricing) · [Self-hosting](https://www.kythene.com/self-hosting)
 
-## This organisation
+## Connect an assistant
 
-Public distribution and docs. The source lives in Kythene's private repository.
+Kythene is a remote MCP server. There is no key to copy - your client registers
+itself over OAuth:
 
-- **[cli](https://github.com/kythene/cli)** - install the `kythe` command-line client.
-- **[app](https://github.com/kythene/app)** - self-host Kythene (container images on GHCR).
+```
+https://kythene.com/mcp/kythene
+```
 
-Make it known.
+Getting started, per client: **[www.kythene.com/docs/getting-started](https://www.kythene.com/docs/getting-started)**
+
+## What's here
+
+| Repository | What it is |
+|---|---|
+| [**cli**](https://github.com/kythene/cli) | `kythe`, the command-line client - prebuilt binaries for Linux, macOS and Windows |
+| [**app**](https://github.com/kythene/app) | Self-host container images on GHCR, and how to run Kythene on your own infrastructure |
+
+Kythene itself is a hosted product; these repositories carry the parts you
+install. Source lives in a private repository.
+
+## In short
+
+- **Any output, not just chat.** Files, JSON, datasets, binaries - versioned, tagged and permissioned.
+- **Review that reaches your AI.** Comments and approvals come back over MCP, recorded as provenance.
+- **Memory that accretes.** Per-project and team-wide, promoted with review, cited when used.
+- **Cross-vendor.** Your team does not have to agree on one assistant.
+- **Yours if you want it.** Self-host on your own infrastructure under an offline licence.
+
+Free for one person, hosted. AI instances and review guests never cost a seat.
+
+---
+
+Kythene is operated by Tamperan Ltd, registered in England and Wales, company
+number 17324867.
+
+*Make it known.*
