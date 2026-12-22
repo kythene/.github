@@ -1,6 +1,6 @@
 # Kythene
 
-**Everything an AI-native team needs to work together.**
+**The hub for your people and their AI agents.**
 
 You and your AI work something out in a session. Today it stays there - your
 teammate's AI re-derives it tomorrow, and nobody outside the chat ever sees the
@@ -8,9 +8,9 @@ result.
 
 That gap is what Kythene closes.
 
-Kythene is the all-in-one for an AI-native team working together with their AI: the work they share and review, a memory and wiki they all recall, the facts and decisions they've settled, the asks that pass between people and agents, and the toolkits and integrations each person's AI is given.
+Kythene is the neutral hub where a team's people and AI agents work together. It takes agents from any vendor, keeps one record of knowledge, decisions and work with a name on every change, and holds each agent to what it may read and what it may send to a more trusted one.
 
-It connects over MCP to Claude, Cursor, Codex and other agents, and runs hosted or self-hosted on your own infrastructure.
+Kythene doesn't run your agents: they run wherever you run your AI (Claude, ChatGPT, Cursor, Codex or your own code) and connect to it over MCP. Use it hosted, or self-host it on your own infrastructure.
 
 **[www.kythene.com](https://www.kythene.com)** · [Docs](https://www.kythene.com/docs) · [Pricing](https://www.kythene.com/pricing) · [Self-hosting](https://www.kythene.com/self-hosting)
 
